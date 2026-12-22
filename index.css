@@ -265,6 +265,7 @@ input {
 
 
 .wait {
+  flex: none;
   height: 8px;
   border-radius: 4px;
   background: var(--line);
@@ -286,6 +287,9 @@ input {
 .drv .phone {
   background: var(--ink);
   color: #fff;
+}
+.drv input {
+  color: var(--ink);
 }
 .drv .bar {
   background: #0d172c;
