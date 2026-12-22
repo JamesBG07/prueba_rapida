@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Prototipo mototaxi Pensilvania</title>
+    <link rel="stylesheet" href="index.css">
+  </head>
+  <body data-tab="p">
+    <header class="top">
+      <p>Prototipo con datos de ejemplo. No pide servicios reales.</p>
+      <button data-a="reset">Empezar de nuevo</button>
+    </header>
+
+    
+    <nav class="tabs" aria-label="Pantalla">
+      <button data-a="tab" data-v="p" id="tp">Pasajero</button>
+      <button data-a="tab" data-v="d" id="td">Conductor</button>
+    </nav>
+
+    <main class="phones">
+      <section class="col pas">
+        <h2>Celular del pasajero</h2>
+        <div class="phone">
+          <div class="bar">
+            <b>Mototaxi</b>
+            <span>Pensilvania</span>
+          </div>
+          <div class="zocalo"></div>
+          <!-- JavaScript escribe aquí la pantalla del pasajero -->
+          <div class="scr" id="P" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="col drv">
+        <h2>Celular del conductor</h2>
+        <div class="phone">
+          <div class="bar">
+            <b>Conductor</b>
+            <button class="toggle" data-a="avail" id="av"></button>
+          </div>
+          <div class="zocalo"></div>
+          <div class="scr" id="D" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+    <script src="main.js"></script>
+  </body>
+</html>
